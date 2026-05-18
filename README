@@ -1,25 +1,229 @@
-# IDS568 Coursework Portfolio
+# IDS568 Coursework Portfolio — End-to-End MLOps, GenAI, and Production Analytics Journey
 
-This repository serves as a central navigation hub for all IDS568 coursework projects.
+This repository serves as a centralized portfolio hub for my complete IDS568 coursework progression, showcasing how individual milestones evolved from foundational deployment into full production-oriented GenAI system design.
 
-## Milestones
+Rather than isolated assignments, these repositories collectively represent a structured buildout of real-world machine learning operations capabilities:
 
-### Milestone 1 – Model Serving  
-https://github.com/MengyiWang-W/mlops-milestone1-model-serving.git
+**Model Development → Deployment → Retrieval-Augmented Generation (RAG) → Monitoring → Agentic Systems → Final Integrated Production Project**
 
-### Milestone 2 – Deployment Pipeline  
-https://github.com/MengyiWang-W/IDS568-Project.git
-### Milestone 3 – RAG System  
-https://github.com/MengyiWang-W/ids568-milestone3-mwang233.git
+---
 
-### Milestone 4 – Monitoring  
-https://github.com/MengyiWang-W/ids568-milestone4-mwang233.git
+# Portfolio Objective
 
-### Milestone 5 – Agentic Workflow  
-https://github.com/MengyiWang-W/ids568-milestone5-mwang233.git
+This portfolio demonstrates practical experience in designing, deploying, evaluating, monitoring, and iterating AI/ML systems through progressively more advanced milestones.
 
-### Milestone 6 – Final Optimization  
-https://github.com/MengyiWang-W/ids568-milestone6-mwang233.git
+It highlights both technical implementation and system-thinking across:
+- Model Serving
+- Cloud Deployment
+- CI/CD Foundations
+- Retrieval-Augmented Generation (RAG)
+- Vector Search
+- Observability & Monitoring
+- Drift Detection
+- Agentic Workflow Design
+- End-to-End Production Integration
 
-### Final Project  
-https://github.com/MengyiWang-W/ids568-final-project-mwang233.git
+---
+
+# Core Technical Skills Demonstrated
+
+## Engineering & Deployment
+- Python
+- FastAPI
+- Docker
+- Cloud Run / Cloud Functions
+- API Deployment
+- CI/CD Foundations
+- GitHub Actions
+
+## Machine Learning & GenAI
+- Model Training
+- Pickle Model Packaging
+- Sentence Transformers
+- FAISS Vector Database
+- Retrieval-Augmented Generation (RAG)
+- Prompt Workflow Design
+- Local LLM / Ollama Integration
+
+## Monitoring & Evaluation
+- Prometheus Metrics
+- Latency Tracking
+- Success Rate Monitoring
+- Drift Detection
+- PSI (Population Stability Index)
+- A/B Testing Framework
+- Chunking Strategy Evaluation
+
+## Advanced System Design
+- Agentic Workflow
+- Multi-step Reasoning Pipeline
+- Modular MLOps Architecture
+- Production Debugging
+- Performance Optimization
+
+---
+
+# Repository Roadmap (Milestone Breakdown)
+
+---
+
+## Milestone 1 — Model Serving
+### Focus:
+Foundational machine learning deployment and environment setup.
+
+### Key Deliverables:
+- Initial MLOps environment configuration
+- Basic model training workflow
+- FastAPI model serving
+- Cloud deployment setup
+- CI introduction
+
+### Skills:
+`FastAPI` `Cloud Run` `Cloud Functions` `Python Deployment`
+
+### Repository:
+[Milestone 1 Repository](https://github.com/MengyiWang-W/mlops-milestone1-model-serving)
+
+---
+
+## Milestone 2 — Deployment Pipeline
+### Focus:
+From model training to reproducible deployment.
+
+### Key Deliverables:
+- Dockerized application
+- Deployment-ready structure
+- API endpoint integration
+- Automated deployment logic
+- Packaging trained models
+
+### Skills:
+`Docker` `Deployment Pipeline` `Model Packaging` `Testing`
+
+### Repository:
+[Milestone 2 Repository](https://github.com/MengyiWang-W/IDS568-Project)
+
+---
+
+## Milestone 3 — Retrieval-Augmented Generation (RAG)
+### Focus:
+Transition from traditional ML systems into GenAI architecture.
+
+### Key Deliverables:
+- Document ingestion
+- Text chunking experiments
+- Embedding generation
+- FAISS vector indexing
+- Retrieval pipeline
+- LLM integration
+- Chunking strategy comparison
+
+### Skills:
+`RAG` `FAISS` `Embeddings` `Ollama` `Prompt Pipeline`
+
+### Repository:
+[Milestone 3 Repository](https://github.com/MengyiWang-W/ids568-milestone3-mwang233)
+
+---
+
+## Milestone 4 — Monitoring & Observability
+### Focus:
+Production-level operational awareness.
+
+### Key Deliverables:
+- Prometheus integration
+- Request success/failure metrics
+- Latency distribution
+- Monitoring dashboards
+- Drift detection
+- System health instrumentation
+
+### Skills:
+`Prometheus` `Monitoring` `Drift Detection` `Observability`
+
+### Repository:
+[Milestone 4 Repository](https://github.com/MengyiWang-W/ids568-milestone4-mwang233)
+
+---
+
+## Milestone 5 — Agentic Workflow
+### Focus:
+Building beyond static pipelines into agent-based systems.
+
+### Key Deliverables:
+- Agent orchestration
+- Workflow control
+- Multi-step execution
+- Agent traces
+- Automation structure
+
+### Skills:
+`Agentic AI` `Workflow Design` `Execution Chains`
+
+### Repository:
+[Milestone 5 Repository](https://github.com/MengyiWang-W/ids568-milestone5-mwang233)
+
+---
+
+## Milestone 6 — Final Optimization
+### Focus:
+System refinement, scalability, and performance iteration.
+
+### Key Deliverables:
+- System tuning
+- Performance improvement
+- Optimization strategies
+- Final architecture improvements
+
+### Skills:
+`Optimization` `Scalability` `Production Refinement`
+
+### Repository:
+[Milestone 6 Repository](https://github.com/MengyiWang-W/ids568-milestone6-mwang233)
+
+---
+
+# Final Project — Integrated Production System
+### Focus:
+Comprehensive synthesis of all milestone concepts into one end-to-end system.
+
+### Key Deliverables:
+- Full pipeline integration
+- Monitoring + RAG + Deployment unification
+- Production architecture
+- Dashboarding
+- Documentation
+- End-to-end MLOps lifecycle
+
+### Skills:
+`Full Stack MLOps` `GenAI Systems` `Production Architecture`
+
+### Repository:
+[Final Project Repository](https://github.com/MengyiWang-W/ids568-final-project-mwang233)
+
+---
+
+# Progression Summary
+
+## Evolution Path:
+**Serving → Deployment → GenAI Retrieval → Monitoring → Agentic Systems → Production Integration**
+
+This structure reflects not only technical breadth, but also increasing system maturity from prototype to production.
+
+---
+
+# Intended Use
+This portfolio is designed for:
+- Recruiters
+- Internship Applications
+- MLOps / Data / AI Portfolio Review
+- Academic Showcase
+- Technical Capability Demonstration
+
+---
+
+# Author
+**Mengyi Wang**  
+Business Analytics | Data / AI Systems | MLOps + GenAI Development
+
+GitHub Profile: https://github.com/MengyiWang-W
